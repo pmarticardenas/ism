@@ -1,0 +1,4014 @@
+[
+ {
+  "id": "e25_01",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "In which situation is a licensing agreement most beneficial for an internationalizing firm?",
+  "options": [
+   "When the firm aims to integrate vertically",
+   "When the firm seeks to avoid sharing its technology",
+   "When the firm has a strong brand but lacks resources to invest abroad",
+   "When the firm wants to fully control its foreign operations"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_02",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following is a strategic reason for a firm to expand internationally?",
+  "options": [
+   "To concentrate on a single market segment",
+   "To increase logistical complexities and costs",
+   "To standardize all products without adaptation",
+   "To diversify risk and reduce dependency on a single market"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_03",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "About Contract Manufacturing, what sentence is true:",
+  "options": [
+   "Statement 1: Contract Manufacturing is when a company gives part of the production to another company",
+   "Statement 2: Contract Manufacturing is also called Outsourcing",
+   "Both Statements are true",
+   "None of these statements is true"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_04",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "About Management Contracting, what sentence is true:",
+  "options": [
+   "Statement 2: A management contract is an agreement under which operational control of an enterprise is vested by contract in a separate enterprise which performs the necessary managerial functions in return for a fee.",
+   "None of these statements is true",
+   "Statement 1: It involves not just selling a method of doing things (as with franchising or licensing) but involves actually doing them.",
+   "Both Statements are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_05",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following best describes a deployment strategy in international business?",
+  "options": [
+   "Establishing a strong local supply chain in a foreign market",
+   "Investing heavily in R&D to innovate new products for global markets",
+   "Rapidly expanding operations to multiple international markets with minimal local adaptation",
+   "Deepening relationships with local partners to gain market insights"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_06",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Why might a company decide to go international to seek new markets?",
+  "options": [
+   "To avoid domestic competition entirely",
+   "To focus exclusively on domestic product development",
+   "To increase tax liabilities and regulatory burdens",
+   "To overcome limited growth opportunities in the domestic market"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_07",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Regarding mergers and acquisitions",
+  "options": [
+   "None of the answers is correct",
+   "In mergers at least one of the companies or part of a company disolves.",
+   "In all kind of mergers all of the companies dissolve to create a new one.",
+   "In Merger by absorption and in acquisition, at least one company disolves."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_08",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "When a company decides to internationalize, what is typically the first strategic decision it must make?",
+  "options": [
+   "Where to expand",
+   "How to finance the expansion",
+   "How to adapt the product",
+   "What type of organizational structure to use"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_09",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following strategies did KFC employ to establish a strong presence in China?",
+  "options": [
+   "Standardized global marketing campaigns",
+   "Limited adaptation of restaurant décor and ambiance",
+   "Slow and cautious expansion to minimize risk",
+   "Building a robust local supply chain and distribution network"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_10",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How does a development strategy typically manifest in a multinational corporation?",
+  "options": [
+   "By focusing on short-term profits in existing markets",
+   "By consolidating operations and reducing the number of international markets served",
+   "By investing in long-term capabilities and innovations to enter new markets",
+   "By reducing local market responsiveness to streamline global operations"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_11",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "About Joint Venture, what sentence is true:",
+  "options": [
+   "All answers are true",
+   "The partners provide its own sources: investment, knowledge, personnel, technology, assets, trademark, participation in strategic development (this is what differentiates a JV from a mere investment)",
+   "The Joint Venture has its own activity",
+   "It consists of an agreement in which two or more companies (parent companies) create a new company with independent legal identity (daughter company) to achieve together a specific task."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_12",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which international strategic management decision did GM make when it decided to exit the European market by selling its Opel/Vauxhall division?",
+  "options": [
+   "Introducing new models tailored to European tastes",
+   "Diversification of product lines in Europe",
+   "Focusing on core markets and improving financial performance",
+   "Expansion of operations across more European countries"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_13",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What is a key characteristic of a transnational strategy?",
+  "options": [
+   "High local responsiveness and high global integration",
+   "Balanced local responsiveness and global integration",
+   "High local responsiveness and low global integration",
+   "Low local responsiveness and low global integration"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_14",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What was a key element of KFC's strategy that contributed to its success in the Chinese market?",
+  "options": [
+   "Extensive localization of the menu to cater to Chinese tastes",
+   "Strict adherence to the original American menu",
+   "Minimal investment in local supply chains",
+   "Heavy reliance on expatriate management"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_15",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following is an advantage of using a joint venture as an entry mode?",
+  "options": [
+   "Full control over operations",
+   "Access to local partner's knowledge",
+   "Complete profit retention",
+   "Minimal risk exposure"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_16",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How did KFC address local competition in the Chinese market?",
+  "options": [
+   "By importing all ingredients from the United States",
+   "By lowering prices to unsustainable levels",
+   "By radically adopting local business practices and cultural elements",
+   "By only operating in major urban centers"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_17",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which entry mode allows a firm to enter a foreign market with limited investment but with a high degree of local responsiveness?",
+  "options": [
+   "Franchising",
+   "Wholly Owned Subsidiary",
+   "Joint Venture",
+   "Exporting"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_18",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following is NOT a common motivation for companies to go international:",
+  "options": [
+   "Technological stagnation",
+   "Resource seeking",
+   "Strategic asset seeking",
+   "Market expansion"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_19",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What is a primary goal of a deepening strategy in international markets?",
+  "options": [
+   "Standardizing products and marketing strategies across all markets",
+   "Achieving immediate cost reductions through offshoring",
+   "Entering new markets without significant initial investment",
+   "Enhancing the local presence and market share by adapting products and practices"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_20",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What is one of the main challenges of managing a transnational strategy?",
+  "options": [
+   "Centralizing decision-making processes",
+   "Balancing global efficiency with local responsiveness",
+   "Ensuring uniformity in product offerings",
+   "Achieving low-cost production"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_21",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What sentence is true (about Franchising vs Licensing)?",
+  "options": [
+   "In Franchising the brand and name are more protected than in licensing",
+   "The difference is that licensing is a legal relationship that is limited in scope and relates only to the use of a trademark or technology, whereas franchising involves a relationship that goes beyond the grant of a trademark and includes a broader relationship of control (point of sales, marketing, products, prices, training, etc.)",
+   "All are true",
+   "Franchising and Licensing are basically very similar mechanisms. Both intermediate with almost no differences."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_22",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Regarding the Hierarchical Model, what sentence is true:",
+  "options": [
+   "It has 3 different levels of decision making regarding how to go abroad. Level 1 (non-equity / equity modes). Level 2 (Non-equity: export or contractual agreement. Equity: equity joint venture or wholly owned). Level 3. In export: direct or indirect or others; in contractual agreement: licensing, franchising, outsourcing, others; in equity JV: equal, minority, majority; in wholly owned subsidiaries: greenfield, acquisition, others",
+   "All the answers are true",
+   "It has 3 different levels of decision making regarding how to go abroad with sales and production subsidiaries in the agreement level",
+   "It has 3 different levels of decision making regarding how to choose a foreign country"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_23",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "LIDL's Expansion in the United States — What international business strategy does LIDL follow in the United States?",
+  "options": [
+   "None of the answers is true",
+   "Multidomestic",
+   "Transnational",
+   "Global"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_24",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How did ILLY Espressamente ensure consistency and quality across its international locations?",
+  "options": [
+   "By sourcing coffee locally in each market",
+   "By frequently changing the menu to adapt to local tastes",
+   "By allowing local managers complete autonomy in operations",
+   "By providing extensive training and using standardized processes"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_25",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What strategic consideration influenced GM's decision to focus on its core markets in the U.S. and China after divesting in Europe and India?",
+  "options": [
+   "Increased regulatory challenges in Europe and India",
+   "Higher growth potential and profitability in the U.S. and China",
+   "Shift towards luxury vehicle manufacturing",
+   "Desire to reduce overall global market presence"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_26",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What was a key factor in ILLY Espressamente's choice of locations for its international cafes?",
+  "options": [
+   "Proximity to coffee-growing regions",
+   "Availability of low-cost labor",
+   "Countries with lax food safety regulations",
+   "Countries with high disposable income"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_27",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What is a key consideration for a firm when deciding where to internationalize?",
+  "options": [
+   "The similarity of legal systems between the host and home countries",
+   "The market demand and growth potential in the host country",
+   "The availability of cheap labor regardless of quality",
+   "The complexity of setting up operations in the home country"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_28",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "About Joint Venture, what sentence is true (vertical / national / horizontal)?",
+  "options": [
+   "Vertical Joint Venture is an agreement between companies with a client-supplier relationship.",
+   "There are national joint ventures, when the partner companies are from the same country",
+   "Horizontal Joint Venture is an agreement between companies that are in the same industry (are competitors)",
+   "All answers are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_29",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How should a company evaluate political risk when choosing a new international market?",
+  "options": [
+   "By focusing solely on the economic potential of the market",
+   "By prioritizing markets with the highest tariffs",
+   "By analyzing the stability and friendliness of the host country's government towards foreign investment",
+   "By ignoring historical relations between the host and home countries"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_30",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following is a potential downside of a wholly owned subsidiary entry mode?",
+  "options": [
+   "Reduced profit margins",
+   "Loss of control over operations",
+   "Limited market knowledge",
+   "High level of resource commitment"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_31",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "What operational approach did KFC take to ensure the success of its restaurants in China?",
+  "options": [
+   "Empowering local managers with significant autonomy",
+   "Centralizing decision-making at the U.S. headquarters",
+   "Offering a limited menu to maintain simplicity",
+   "Avoiding partnerships with Chinese firms"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_32",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How do managers decide about what entry method to choose?",
+  "options": [
+   "Some authors observed over 10,000 real cases of entry modes in China and saw that managers decide among all possible methods at the same level at the same time, motivated by search for new markets and efficiency.",
+   "All companies start with export, anything else is too risky.",
+   "Some authors observed over 10,000 real cases of entry modes in China and saw that managers decide in different levels: the first decision level is to decide between export or joint venture.",
+   "Some authors observed over 10,000 real cases of entry modes in China and saw that managers decide in different levels: the first decision level is to decide whether to enter without equity or with equity"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_33",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which of the following best describes a multidomestic strategy?",
+  "options": [
+   "Pursuing cost leadership on a domestic scale",
+   "Standardizing products for global markets",
+   "Centralizing operations in a single location",
+   "Adapting products to meet local needs"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_34",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How do successful firms typically manage cultural differences in their international operations?",
+  "options": [
+   "By centralizing all cultural decisions",
+   "By ignoring cultural differences",
+   "By imposing the home country culture",
+   "By adapting business practices to local cultures"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_35",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "How does a global strategy typically differ from a transnational strategy?",
+  "options": [
+   "Global strategy decentralizes decision-making",
+   "Global strategy relies on local responsiveness",
+   "Global strategy emphasizes local market adaptation",
+   "Global strategy focuses on cost reductions through standardization"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_36",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "About Contract Turnkey, what sentence is true:",
+  "options": [
+   "Both statements are true",
+   "None of these statements is true",
+   "Statement 2: Contract Turnkey is when a company or contractor is asked to design and implement the project for their client, and when everything is ready, the contractor \"gives the key\" to the client so the client can manage the business. It is a very common mechanism in industries such as pharmaceutical, mining, chemical.",
+   "Statement 1: Contract Turnkey is when a company gives part of the production to another company"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_37",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Why might a company choose franchising as an entry mode?",
+  "options": [
+   "To maintain full control over its operations",
+   "To integrate vertically with local suppliers",
+   "To allow rapid expansion with low capital investment",
+   "To fully own the foreign operations"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_38",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "When selecting an international market, which factor is most critical for assessing market potential?",
+  "options": [
+   "Geographic distance from the home country",
+   "Similarity to the home market",
+   "Cultural differences",
+   "Market size and growth potential"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_39",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which entry mode did ILLY Espressamente primarily use for its international expansion?",
+  "options": [
+   "Exporting",
+   "Wholly Owned Subsidiaries",
+   "Joint Ventures",
+   "Franchising"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "e25_40",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "examen_2025",
+  "origin": "Final Exam 40% (2024)",
+  "verified": true,
+  "format": "exam_mc",
+  "question": "Which entry mode involves the highest level of risk and control for a company?",
+  "options": [
+   "Joint Venture: due to the high risk of intercultural differences.",
+   "Exporting",
+   "Wholly Owned Subsidiary",
+   "Licensing"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Official answer from the Aula Global exam review."
+ },
+ {
+  "id": "isb_001",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding the entry modes:",
+  "options": [
+   "Franchising, licensing and contract manufacturing is the option that gives you the maximum control over your brand",
+   "Doing FDI is the most risky option but also the option that gives you the maximum control over your brand",
+   "None of the answers is true",
+   "Franchising, licensing and export are the easiest and most common"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "FDI is the riskiest entry mode but gives the maximum control over the brand; franchising/licensing give low control."
+ },
+ {
+  "id": "isb_002",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "About Licensing, what sentence is true:",
+  "options": [
+   "All the answers are true",
+   "Franchising is different than Licensing because licensing is used to license a trademark, name, brand, or technological process. Franchising is used for business models with their own trademarks and products",
+   "Licensing is a common mechanism for those companies who decide to follow a growth strategy",
+   "The Licensor is a supplier who allows an operator, or a Licensee, to use the supplier's trademark against a fee"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "All statements about licensing are correct: the franchising-vs-licensing distinction, licensing as a growth mechanism, and the licensor definition."
+ },
+ {
+  "id": "isb_003",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding the decision how to enter in the new market, companies have different options:",
+  "options": [
+   "None of these answers is true",
+   "All entry methods are adequate for a particular situation",
+   "The FDI options to enter in a new country have less risk than the intermediate options",
+   "The different entry methods imply different investment level, therefore different risk level but also different level of control"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Different entry methods imply different investment, therefore different risk and different levels of control."
+ },
+ {
+  "id": "isb_004",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The international business strategy:",
+  "options": [
+   "Sentence 1: Will tend to be global if there is no homogenization of customers needs, tastes and preferences",
+   "Both sentences are true",
+   "Sentence 2: Will tend to respond to local needs if there is no restrictions imposed by local government",
+   "None of the 2 sentences are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Both sentences are false: a business strategy tends to be GLOBAL when there IS homogenization of needs, and to respond LOCALLY when there ARE local restrictions."
+ },
+ {
+  "id": "isb_005",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "China has made a commitment to convert to electric cars and Tesla, an electric car manufacturer, hopes to participate in this market. The company is negotiating to manufacture cars in Shanghai. Most of the car parts will be the same as those built in the US, but adaptation to local conditions and regulations is necessary to appeal to Chinese customers. Tesla foresees a need for a",
+  "options": [
+   "Transnational Strategy , \" Think Global, Act Local\"",
+   "Multidomestic Strategy",
+   "Standardization or Global Strategy",
+   "Export"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Same parts as the US (cost standardization) plus local adaptation = Transnational ('think global, act local')."
+ },
+ {
+  "id": "isb_006",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding mergers and acquisitions",
+  "options": [
+   "Given Companies A and B, merge by absorption is when the owners of A own everything (A and B) but A and B are 2 different companies with same owners. 2 different Balance Sheets.",
+   "Given Companies A and B, merge by absorption is when the owners of B disappear and the owners of A own everything. A and B now are one company. Assets and Liabilities of B are in the same Balance Sheet with Assets and Liabilities of A.",
+   "Given Companies A and B, an acquisition is when the owners of B disappear and the owners of A own everything. A and B now are one company. Assets and Liabilities of B are in the same Balance Sheet with Assets and Liabilities of A.",
+   "None of the answers is true"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Merge by absorption: B disappears, A owns everything, and B's assets/liabilities join A's balance sheet."
+ },
+ {
+  "id": "isb_007",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "There are many theories about the reason why companies go international. Which one is the right one?: 1) : Vernon theory explains the reason to go international based on the need of vertical integration 2): Dunning with the eclectic paradigm or OLI framework, explains the reason of internationalization by adding new factors to the existing internalization theory",
+  "options": [
+   "Only 1) is correct",
+   "None of these 2 Statements, Vernon and Dunning are true",
+   "both, 1) and 2) are correct",
+   "Only 2) is correct"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Only statement 2 (Dunning's OLI/eclectic paradigm) is correct; Vernon's theory relates to technology/product life cycle, not vertical integration."
+ },
+ {
+  "id": "isb_008",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Regarding M&As:",
+  "options": [
+   "A merge by absorption is the only merge that is the same as an acquisition",
+   "In mergers and acquisitions at least one company or part of a company disappears",
+   "all are true",
+   "In an absorption merger, the absorbent increases its balance sheet by the size of the assets and liabilities of the absorbed"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "In mergers and acquisitions at least one company (or part of it) disappears (confirmed by the 2025 exam)."
+ },
+ {
+  "id": "isb_009",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is Ford International Business Strategy, based on the explanation below: Ford is producing a \"world car\" that has many common platform elements that accommodate a range of add-ons. That way Ford benefits from the standardization of costly elements that the consumer does not see but can add custom elements to meet country laws, can customize marketing to local standards, and can provide unique products to meet local tastes.",
+  "options": [
+   "Transnational because they seek both the advantages of cost reduction by standardizing some parts of the vehicle and adapting a bit to the local requirements.",
+   "Global or standardization strategy, they try to gain economies of scale with the world car.",
+   "None of the answers is correct",
+   "Multidomestic strategy because they are adapting to local requirements with no economies of scale"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Common 'world car' platform (cost standardization) plus local customization = Transnational."
+ },
+ {
+  "id": "isb_010",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The company \"A\" Splits-up means:",
+  "options": [
+   "A Split-Up is the creation of an independent company through the sale of an existing business or division of a parent company A.",
+   "Company A disappears completely",
+   "Company A disappears completely and transfers its Assets and Liabilities to at least 2 other new companies B and C.",
+   "None of the answers is correct"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "In a split-up, company A disappears completely and transfers its assets/liabilities to at least two new companies."
+ },
+ {
+  "id": "isb_011",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The \"Paradox of being consistent\" means",
+  "options": [
+   "Statement B: intangible assets provide firms with capabilities that may drive superior performance and become sources of competitive advantage but it is not enough to succeed in a foreign market. A good example is NFL sports league, among the most profitable in the world, failed in its efforts to expand into Europe",
+   "Statement A: Firms with a proven competitive advantage in their home country often fail when they move abroad. A good example is Walmart, the most successful discount retailer in the US performed poorly when it expanded to Germany, Brazil, and China",
+   "All 3 statements are true",
+   "Statement C: firm must possess a solid competitive advantage in its home national market to overcome the challenges inherent to entering foreign market, however, a home-market competitive advantage is usually built on internal (value chain) and external (environment) consistency, the more successful is in the home market, the harder to replicate in other environments."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The paradox of being consistent = a home-market advantage built on internal/external consistency is the harder to replicate abroad the more successful it is at home."
+ },
+ {
+  "id": "isb_013",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding Divest mechanisms:",
+  "options": [
+   "A spin-off is the creation of an independent company through the sale or distribution of new shares of an existing SBU or division of a parent company. The shareholders of the mother company are offered shares of the spin off company.",
+   "A pure split up is the creation of an independent company through the sale or distribution of new shares of an existing SBU or division of a parent company.",
+   "In a partial split up the mother company disappears",
+   "All answers are true"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Spin-off: an independent company is created via sale/distribution of new shares of an existing SBU; shareholders of the parent receive shares of the spin-off."
+ },
+ {
+  "id": "isb_014",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "A local competitive advantage is necessary but not sufficient for a successful global strategy. Why?",
+  "options": [
+   "Only Statement A: The liability of being a foreigner",
+   "At least one statement is not correct",
+   "Only Statement B: The paradox of being consistent",
+   "Both statements are correct"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Both the liability of being a foreigner and the paradox of being consistent explain why a local advantage is necessary but not sufficient abroad."
+ },
+ {
+  "id": "isb_015",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Where to go internationally, is a strategic decision that needs to consider many variables for example",
+  "options": [
+   "The growth potential of the market for our product in the foreign country",
+   "All the answers are correct",
+   "The volume of sales of the product category in the foreign market",
+   "The geographic and cultural distance of the home country and the foreign"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Where to go international depends on many variables: growth potential, sales volume of the category, and geographic/cultural distance."
+ },
+ {
+  "id": "isb_016",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What sentence is true:",
+  "options": [
+   "A business strategy that works in the home country always works in the foreign markets",
+   "None of these answers is true",
+   "A business strategy that works in the home country never works in the foreign markets",
+   "A business strategy that works in the home country, does not always work in the foreign markets"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "A business strategy that works at home does not always work in foreign markets."
+ },
+ {
+  "id": "isb_017",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In class we discuss one case to apply and understand the complexity of the strategic question \"where to go international\", and we use some tools to help to make the decision about what countries to choose. Do you remember what tools we used?",
+  "options": [
+   "CAGE, BCG, McKinsey",
+   "5 Forces of Porter and PESTEL and BCG",
+   "5 Forces, Internal analysis and CAGE",
+   "Internal analysis and 5 Forces"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "The country-selection case used CAGE, BCG and McKinsey tools."
+ },
+ {
+  "id": "isb_018",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The \"Liability of being a foreigner\" means:",
+  "options": [
+   "All statements are true regarding the liability of being a foreigner",
+   "Need of coordination across geographical distance",
+   "Greater risk of discriminatory treatment by governments of the country in which they are located.",
+   "Unfamiliarity with the environment (cultural, political, economic, social differences)"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "The liability of being a foreigner covers unfamiliarity with the environment, coordination across distance and risk of discriminatory treatment."
+ },
+ {
+  "id": "isb_019",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "How do managers decide about what entry method to choose?",
+  "options": [
+   "Some authors have observed over 10.000 real cases of entry modes in China and have seen that managers decide among all possible methods of entry at the same level at the same time. Reasons like search for new markets and search for efficiency is what motivates them.",
+   "Some authors have observed over 10.000 real cases of entry modes in China and have seen that managers decide among all possible methods of entry in different levels: the first decision level is to decide between export or joint venture.",
+   "All companies start with export, anything else is too risky.",
+   "Some authors have observed over 10.000 real cases of entry modes in China and have seen that managers decide among all possible methods of entry in different levels: the first decision level is to decide whether to enter without equity or with equity"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Managers decide in levels; the first decision is whether to enter without equity or with equity (confirmed by the 2025 exam)."
+ },
+ {
+  "id": "isb_020",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In class we discuss one case to apply and understand the complexity of the strategic question \"where to go international\", and we use some tools to help to make the decision what countries to choose. Do you remember what case it was?",
+  "options": [
+   "General Motors",
+   "ILLY espressamente",
+   "OATLY",
+   "KFC"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The where-to-go case discussed in class was ILLY Espressamente."
+ },
+ {
+  "id": "isb_021",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding company Culture:",
+  "options": [
+   "All the answers are true",
+   "The culture of a company is not giving free coffee and having a nice chill-out room, …",
+   "In mergers and acquisitions understanding the other company culture is a must to succeed",
+   "Building a Company Culture is Building a team of people who are committed to the same purposes, same values, and same ideals."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "All statements about company culture are true."
+ },
+ {
+  "id": "isb_022",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "About Franchising, what sentence is true:",
+  "options": [
+   "Franchising is very common in fast food chains, but we can find franchising in many other industries, like real estate, hotel chains, textile and apparel retail stores, etc…",
+   "The franchisor is a supplier who allows an operator, or a franchisee, to use the supplier's trademark and distribute the supplier's goods",
+   "Franchising is a common mechanism for those companies who decide to follow a growth strategy",
+   "All the answers are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "All statements about franchising are true."
+ },
+ {
+  "id": "isb_025",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is the correct order from less investment and Less risk and less control to more investment and more risk and more control",
+  "options": [
+   "Indirect Export, Direct Export, Licensing, Joint venture, Sales Subsidiary, Production Subsidiary",
+   "Indirect Export, Direct Export, Franchising, Joint Venture, Sales Subsidiary, Production Subsidiary",
+   "Indirect Export, Direct Export, Licensing, Joint Venture, Production Subsidiary, Sales Subsidiary",
+   "Indirect Export, direct Export, Licensing, Sales Subsidiary, Joint Venture, Production Subsidiary"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "From least to most investment/risk/control: Indirect Export, Direct Export, Licensing, Joint Venture, Sales Subsidiary, Production Subsidiary."
+ },
+ {
+  "id": "isb_026",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the video seen in class we learnt about the Chinese companies going international: Statement 1: most of the foreign countries and continents are happy with the internationalization of chinese companies because it brings new sources to the country Statement 2: Australia, Canada and the US are more suspicious about Chinese companies foreign activities. In part it has to do with political reasons but also it has to do with the sectors, like telecom operations.",
+  "options": [
+   "Only statement 2 is correct",
+   "Both Statements are true",
+   "None of these 2 Statements is true",
+   "Only statement 1 is correct"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Only statement 2 is true: the US, Canada and Australia are more suspicious of Chinese foreign activity (political reasons and sensitive sectors like telecom)."
+ },
+ {
+  "id": "isb_028",
+  "type": "multiple_choice",
+  "topic": "Porter Diamond & Country Competitiveness",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Porter Diamond's model says:",
+  "options": [
+   "Basic factors are the key to provide an advantage",
+   "The lower the demand conditions of a country in a particular industry, the more competitive is the country in this industry",
+   "The higher the demand conditions of a country in a particular industry, the more competitive is the country in this industry",
+   "Domestic rivalry makes the country less competitive"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "In Porter's Diamond, the higher (more demanding) the domestic demand conditions, the more competitive the country is in that industry."
+ },
+ {
+  "id": "isb_029",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "JP Morgan Chase is a multinational bank, headquartered in New York City and in London, but it has offices around the world. For example, the bank began operations in Japan in 1924 and in Indonesia during the early 1920s. The bank has operated in Saudi Arabia and India since the 1930s. Because regulations and regulators are unique to each country, JP Morgan Chase has chosen:",
+  "options": [
+   "Transnational Strategy",
+   "Global Strategy",
+   "Standardization Strategy",
+   "Multidomestic Strategy"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Unique regulations in each country => adapt to each market => Multidomestic strategy."
+ },
+ {
+  "id": "isb_030",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Span of control",
+  "options": [
+   "The amount of layers in an organigram",
+   "None of the given answers is true",
+   "The top people who control the company",
+   "The amount of subordinates a supervisor has."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Span of control = the number of subordinates a supervisor can effectively manage."
+ },
+ {
+  "id": "isb_031",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the video seen in class we learnt that one of the main reasons for Chinese companies to go international is:",
+  "options": [
+   "To export their products",
+   "To look for cheap labor force",
+   "To export their Know How in strategic technologies",
+   "To look for strategic assets to take them back to China"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "A key reason for Chinese firms to go abroad is to seek strategic assets to bring back to China."
+ },
+ {
+  "id": "isb_034",
+  "type": "multiple_choice",
+  "topic": "Porter Diamond & Country Competitiveness",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Michael Porter Diamond's Model explains:",
+  "options": [
+   "It analysis competitive environment identifying Opportunities and Threats",
+   "Explains the attractiveness of an Industry analyzing the generic environment",
+   "None of the answers is true",
+   "Why industries of certain countries are more competitive than others"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Porter's Diamond explains why industries of certain countries are more competitive than others."
+ },
+ {
+  "id": "isb_036",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The companies may grow international in different ways:",
+  "options": [
+   "A waterfall growth means that they enter simultaneously in many different countries",
+   "All answers are correct",
+   "Born global are those that consider the globe as a whole market of action from the beginning",
+   "A sprinkler approach means that they enter gradually in different counties"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "'Born global' firms treat the whole world as their market from the start; waterfall = gradual, sprinkler = simultaneous (the other options swap these)."
+ },
+ {
+  "id": "isb_037",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Companies create and capture value following one of the Three generic Global Strategies: • Deployment • Development • Deepening",
+  "options": [
+   "All 3 are correct",
+   "Development: Basic Global Strategies of Development create and capture value globally by Exploiting the diversity across locations, Acquiring unique capabilities from a specific location and diffusing it globally, Transform them into a new source of competitive advantage, and deploy that advantage globally",
+   "Deployment: create and capture value by Replicating a firm's existing source of competitive advantage in the home market across multiple national market",
+   "Deepening: Basic Global Strategies of Deepening create and capture value globally by Using the differences across countries to either increase WTP or decrease cost while preserving the fundamental business model."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "All three generic global strategies (Deployment, Development, Deepening) are correctly described."
+ },
+ {
+  "id": "isb_038",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "About Sales Subsidiary, what sentence is true:",
+  "options": [
+   "Sales Subsidiary is a mechanism that implies FDI",
+   "A company that is totally or partially owned by the parent company based in another country, and sells goods or services for this parent company",
+   "A sales subsidiary is a company with stock that is more than 50% controlled by another company, which is usually referred to as the parent company or the holding company.",
+   "All answers are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "All statements about a sales subsidiary are true."
+ },
+ {
+  "id": "isb_039",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "About Export, what sentence is true:",
+  "options": [
+   "All the answers are true",
+   "Direct Export means dealing with the export activity, selling directly to the foreign client",
+   "Indirect Export means selling the goods to a local agent. The local agent will sell the goods to the foreign client. The export agent deals with the export activity.",
+   "Export is the mechanism with less investment, less risk and less control over the goods in the foreign market"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "All statements about export are true."
+ },
+ {
+  "id": "isb_040",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "If company \"A\" does an Spin-off means:",
+  "options": [
+   "Company A disappears completely",
+   "None of the answers is correct",
+   "The creation of an independent company through the sale or distribution of shares of an existing business or division of a parent company \"A\". A Spin-off is a type of divestiture.",
+   "Spin-off is the same as a Management Buy Out"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "A spin-off creates an independent company through the sale/distribution of shares of an existing division; it is a type of divestiture."
+ },
+ {
+  "id": "isb_041",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What sentence is true:",
+  "options": [
+   "Entering a market creating a Joint Venture (JV) with a local partner is an internal growth because the company uses its own sources to create the Joint Venture.",
+   "None of the answers is true",
+   "Entering a market with an acquisition of a local company is external growth even though the company may use its own financial sources to acquire the new company.",
+   "Entering a market from scratch with your own sources to opening your own shops or factory, is a clear example of external growth, also known as green field operation"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Acquiring a local company is external growth even if financed with own funds; JV is also external, and greenfield is internal growth."
+ },
+ {
+  "id": "isb_042",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The international business strategy:",
+  "options": [
+   "Multidomestic means adapting the product to each market",
+   "All answers are true",
+   "Global strategy means selling the same product all over the globe",
+   "Transnational means \"thinking global but acting local\""
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "All statements are true: multidomestic = adapt, global = same product worldwide, transnational = think global act local."
+ },
+ {
+  "id": "isb_043",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is 7_Eleven International Business Strategy? \"One can read that 7-eleven, tailors the product selection, payment methods, and marketing to the values and regulations in each country where it operates. For example, in Japan, 7-Eleven allows customers to pay their utility bills at the store\"",
+  "options": [
+   "Differentiation, because they adapt making a difference to the clients",
+   "Low Cost and Penetration (they are almost everywhere)",
+   "Global, because they are globally present",
+   "Multidomestic"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "7-Eleven tailors selection, payments and marketing to each country => Multidomestic."
+ },
+ {
+  "id": "isb_044",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Regarding the Hierarchical Model, what sentence is true:",
+  "options": [
+   "It has 3 different levels of decision making regarding how to go abroad. Level 1 (non equity modes, and equity modes). Level 2 (Non equity: export or contractual agreement. Equity: equity joint venture or wholly owned). Level 3. In export: direct or indirect or others. In contractual agreement: licensing, franchising, outsourcing, others. In equity Joint venture: equal, minority, majority. In wholly owned subsidiaries: green field, acquisition, others",
+   "All the answers are true",
+   "It has 3 different levels of decision making regarding how to go abroad. Level 1 (non equity modes, and equity modes). Level 2 (Non equity: export or agreement. Equity: joint venture or wholly owned). Level 3. In export: direct or indirect. In agreement: sales and production subsidiaries. In Joint venture: equal, horizontal, etc... wholly owned: sales subsidiary, production subsidary, ..",
+   "It has 3 different levels of decision making regarding how to choose a foreign country"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "The detailed 3-level hierarchical model (with equal/minority/majority JV and greenfield/acquisition) is correct (confirmed by the 2025 exam)."
+ },
+ {
+  "id": "isb_045",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Volkswagen Group of America, Inc., including distinguished brands such as Audi, Bentley, Bugatti, Lamborghini and Volkswagen, is a wholly owned subsidiary of Volkswagen AG in Germany. What mechanism is using Volkswagen:",
+  "options": [
+   "Joint Venture",
+   "Contract Manufacturing",
+   "Production Subsidary",
+   "Sales Subsidiary"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Volkswagen Group of America mainly imports and sells the parent's brands => Sales Subsidiary."
+ },
+ {
+  "id": "isb_046",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding company Culture:",
+  "options": [
+   "To build a company culture it's important to define the values, to hire the same values and to live the values everyday.",
+   "The company culture in startups is something easy to achieve",
+   "The company culture is always given and it is impossible to change",
+   "The values of the employees that you hired and not so relevant to achieve a real company"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Building company culture means defining the values, hiring for those values and living them every day."
+ },
+ {
+  "id": "isb_047",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Regarding mergers and acquisitions",
+  "options": [
+   "In all kinds of mergers all of the companies dissolve to create a new one.",
+   "None of the answers is correct",
+   "In Merger by absorption and in acquisition, at least one company dissolves.",
+   "In mergers at least one of the companies or part of a company dissolves."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "In mergers at least one company or part of a company dissolves (confirmed by the 2025 exam)."
+ },
+ {
+  "id": "isb_048",
+  "type": "multiple_choice",
+  "topic": "Porter Diamond & Country Competitiveness",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Michael Porter Diamond's Model includes items such as:",
+  "options": [
+   "Demand Conditions, Factor Conditions, Supporting Industries, Threat of Substitute products, Chance and Government",
+   "None of the answers is true",
+   "Demand Conditions, Factor Conditions, Competitive Rivalry, Threat of new entrants, Chance and Government",
+   "Demand Conditions, Factor Conditions, Supporting Industry, Firm Strategy and Rivalry, Chance and Government"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Porter's Diamond: Demand Conditions, Factor Conditions, Supporting Industries, Firm Strategy & Rivalry, plus Chance and Government."
+ },
+ {
+  "id": "isb_049",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Some important considerations before making the decision to go international are:",
+  "options": [
+   "Foreign government considerations such as: exchange rate, access to resources, transportation, ....",
+   "All answers are true",
+   "Cultural considerations: cultural differences, traditions, translation of the brand....",
+   "Legal and Regulatory considerations such as: Labour law, tax, trademark ....."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "All considerations (foreign-government, cultural, legal/regulatory) matter before going international."
+ },
+ {
+  "id": "isb_050",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Sometimes the decision where to go international (what country to choose) is based on the personal experience of the CEO of the company. Nevertheless, there are some theories that explain why some countries are more competitive than others in the international market. Which one is one of these theories?",
+  "options": [
+   "Porter 5 forces",
+   "Ecleptic Paradigm of Dunning",
+   "Vernon Theory",
+   "Porter Diamond"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Porter's Diamond explains why some countries are more competitive; Dunning/Vernon explain why FIRMS internationalize, and 5 Forces is about industry attractiveness."
+ },
+ {
+  "id": "isb_051",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the video seen in class we learnt that that reasons for Chinese companies to invest overseas may be:",
+  "options": [
+   "Natural Resources because China has shortage in natural resources",
+   "Looking for strategic Assets & Brands not only to grow in the foreign market, but because these assets help the chinese companies to develop their business globally and also in the chinese market which is still one of their main market",
+   "All the answers are true",
+   "New Markets"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "All the reasons are true (natural resources, strategic assets & brands, and new markets)."
+ },
+ {
+  "id": "isb_052",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "About these 2 statements:",
+  "options": [
+   "The strategy may influence the structure of a company",
+   "The structure of a company may influence the strategy",
+   "Only B is true",
+   "None is true",
+   "Only A is true",
+   "A and B are true"
+  ],
+  "answer_letters": [
+   "f"
+  ],
+  "explanation": "Both are true: strategy can influence structure and structure can influence strategy (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_053",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "The profit earning potential of a resource or capability depends on",
+  "options": [
+   "Depends on the trademarks of the company",
+   "On the management",
+   "Creating the advantage, maintaining it, and appropriating it",
+   "None of the answers is correct"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The profit-earning potential of a resource depends on creating the advantage, maintaining it and appropriating it (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_054",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "To elaborate the Strategic Plan of a company",
+  "options": [
+   "It’s better if it is elaborated by a very good external consultancy company",
+   "Employees and managers of the company should participate in the elaboration",
+   "None of the answers is correct",
+   "Only the top management and board of directors should participate in the elaboration of the strategic plan"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Employees and managers of the company should participate in elaborating the strategic plan (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_055",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "If a capacity of a company is valuable and rate but imitable, we are talking about:",
+  "options": [
+   "A temporary competitive advantage",
+   "Competitive parity",
+   "Competitive disadvantage",
+   "Unused competitive advantage"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Valuable and rare but imitable => temporary competitive advantage (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_056",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Domestic rivalry makes the country less competitive. The evaluation and selection criteria of the strategies are:",
+  "options": [
+   "adequacy, feasibility and acceptability",
+   "adequacy, sufficiency and feasibility",
+   "equality, feasibility, and acceptability",
+   "authority, feasibility and acceptability"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "The evaluation/selection criteria of strategies are adequacy, feasibility and acceptability (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_057",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Which statement, is any is true:",
+  "options": [
+   "When we define the international business strategy we are defining the mechanism how to enter to international markets",
+   "When we define a corporate strategy we define how the organisation (corporation) is going to compete",
+   "When formulating a business strategy we decide how to compete. When formulating corporate strategy we decide in what markets and with what products we want to compete",
+   "When formulating a business strategy we define with what products the company wants to do business"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Business strategy = how to compete; corporate strategy = in what markets and with what products (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_058",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "The american company Steel Wheels has the vision to expand into the European Market and it has been analyzing the environment. Which of these statements, if any, would be an Opportunity in the SWOT Matrix of Steel Wheels? Statement 1: It has seen the opportunity of doing an acquisition in UK Statement 2: In UK there is an interesting company for sale Statement 3: The demand in Europe for the products of Steel Wheels is growing Statement 4: Seel Wheels has the opportunity to develop a product for the European Market",
+  "options": [
+   "Statement 2 and 3",
+   "All of these statements are opportunities",
+   "Statement 1,2, and 3",
+   "Statement 2,3, and 4"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Only statements 2 and 3 are opportunities (external facts); statements 1 and 4 are strategies, not opportunities (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_059",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Some of the reasons why companies go international:",
+  "options": [
+   "Internal reasons like search for efficiency",
+   "External reasons like research for strategic assets abroad",
+   "Internal reasons like the pressure felt due to the domestic rivalry",
+   "All the answers are true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "All listed internal and external reasons to go international are true."
+ },
+ {
+  "id": "isb_060",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "When is a cost leadership strategy adequate?",
+  "options": [
+   "When aspects such as quality are important to the consumer",
+   "When the product is standardized and there many suppliers and few forms of differentiation",
+   "None of the answer is correct",
+   "When there are few competitors differentiating with the same criteria."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Cost leadership is adequate when the product is standardized with many suppliers and few forms of differentiation (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_061",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "When is a differentiation strategy adequate?",
+  "options": [
+   "When competition in prices is intense because of the type of products",
+   "When customers have a lot of bargaining power because of their of their large size of providers or because the cost of switching providers is low",
+   "When distinctive features of the product are imitable",
+   "When there are few competitors differentiating with the same criteria"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Differentiation is adequate when there are few competitors differentiating with the same criteria (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_062",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In order for a resource or capacity to give us a sustained competitive advantage over time:",
+  "options": [
+   "none of the answers is correct",
+   "competitive advantage will hardly be sustained over time given the volatility of the current environment",
+   "it is necessary that the 4 variables of the VRIO framework are affirmative",
+   "it is enough that it is valued by the client, is different, and inimitable"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "A sustained competitive advantage requires all four VRIO variables to be affirmative."
+ },
+ {
+  "id": "isb_063",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the context of company development strategies, the expansion strategy based on product development means",
+  "options": [
+   "traditional products in traditional markets",
+   "new products in new markets",
+   "new markets for traditional products",
+   "new products in traditional markets"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Product development = new products in traditional (existing) markets."
+ },
+ {
+  "id": "isb_064",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following elements can be considered part of the general or macroenvironment of the company?",
+  "options": [
+   "increased competition",
+   "lowering of entry barriers",
+   "increased bargaining power of suppliers",
+   "increase in the trade balance deficit"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The increase in the trade balance deficit is part of the general/macro-environment; the others are specific (micro) competitive factors."
+ },
+ {
+  "id": "isb_065",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements indicates the different levels of strategy?",
+  "options": [
+   "micro, meso and macro level",
+   "functional level, business unit and corporate level",
+   "individual, national and international level",
+   "industrial, organizational and international level"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The levels of strategy are functional, business-unit and corporate."
+ },
+ {
+  "id": "isb_066",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the 5 forces analysis, barriers to entry are defined. Which of the following is not a barrier to entry?",
+  "options": [
+   "economies of scale",
+   "capital requirement",
+   "government policy",
+   "economic policy"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Economic policy is not a barrier to entry; economies of scale, capital requirements and government policy are."
+ },
+ {
+  "id": "isb_067",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The bargaining power of suppliers is greater when:",
+  "options": [
+   "the costs of changing providers are high",
+   "all the answers are correct",
+   "the product is important to the customer",
+   "purchase volumes are low"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "All the listed conditions increase suppliers' bargaining power."
+ },
+ {
+  "id": "isb_068",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Within the analysis of the value chain of a library, the acquisition, cataloging and filing of bibliographic funds can be considered as activities of:",
+  "options": [
+   "company infrastructure",
+   "operations",
+   "outbound logistics",
+   "inbound logistics"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Acquisition, cataloguing and filing of materials are inbound logistics activities."
+ },
+ {
+  "id": "isb_069",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding the Strategic Plan",
+  "options": [
+   "the most important part of a strategic plan is the mission, vision and values",
+   "it helps everyone in the organization to know where the company wants to go, and what are the strategical priorities in the coming years",
+   "none of the answers is correct",
+   "it includes goals, actions, timings, KPIs, responsible person"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "A strategic plan includes goals, actions, timings, KPIs and the person responsible."
+ },
+ {
+  "id": "isb_070",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In the context of company’s growth, the penetration strategy pretends to increase the volume of sales gaining new clients from:",
+  "options": [
+   "a new market segment that was not covered before",
+   "same target group, attended by competitors",
+   "all answers are correct",
+   "a new group of clients that was attended by competitors"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Market penetration gains clients from the same target group currently served by competitors (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_071",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The vision of the organization differs from the Mission because:",
+  "options": [
+   "The vision is the reason why a company exists, and the mission is the direction in which the organization wants to go",
+   "The definition of the vision and mission of a company is not so relevant as the formulation of the strategies. The formulation of the strategies is the most important",
+   "The vision is for an organization equivalent to the lighthouse for a boat. It indicates the place where the organization wants to be in the future",
+   "The vision and the mission do not differ that much from each other, that’s why many companies communicate these concepts in the wrong way."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The vision is like a lighthouse: it indicates where the organization wants to be in the future."
+ },
+ {
+  "id": "isb_072",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Porter Value Chain:",
+  "options": [
+   "The internal activities a firm does when transforming inputs to outputs.",
+   "The unique strengths embedded within a firm.",
+   "The firm's ability to create and modify its resources over time.",
+   "The core competency that is most responsible for adding value in each company."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Porter's value chain = the internal activities a firm performs to transform inputs into outputs."
+ },
+ {
+  "id": "isb_073",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In the internal analysis, and according to the resource-based approach, indicate the correct statement:",
+  "options": [
+   "The organizational structure has a secondary role for the success of the company regarding the characteristics of the industrial sector",
+   "It does not make a distinction between tangible and intangible resources.",
+   "None of these answers is correct",
+   "Only tangible resources allow creating a competitive advantage"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "None of the statements is correct (annotated in the source as the first 'none of the answers' question)."
+ },
+ {
+  "id": "isb_074",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Corporate strategies:",
+  "options": [
+   "No answer is correct",
+   "They define for example if the company competes in differentiation.",
+   "They define the company's field of action, that is, in which markets and with which products does it compete",
+   "They define for example how to enter in a new foreign market"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Corporate strategies define the field of action: in which markets and with which products the company competes."
+ },
+ {
+  "id": "isb_075",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Indicate which statement is correct",
+  "options": [
+   "The higher the barriers to entry, the lower the profitability of an industry",
+   "Barriers of mobility do not affect the profitability of an industry",
+   "The higher the barriers of entry, the higher the profitability of an industry",
+   "The higher the barriers of exit, the lower the profitability of an industry"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The higher the barriers of entry, the higher the profitability of an industry (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_076",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Strategic planning is an activity that refers to:",
+  "options": [
+   "A formalized decision-making process that follows a desired representation of the future state of the company.",
+   "A process that provides the measure of the degree of fulfillment of the established objectives.",
+   "To design the functions of the people who make up the company.",
+   "The adjustment of personnel policies to the strategy and business of the company",
+   "A process that guarantees part of the achievements of the company's goals.",
+   "A formalized process to make strategic decisions that includes a desired future position of the company.",
+   "Strategic planning refers to the adjustment of the capacities of the organization to create a competitive position",
+   "The design of the profiles and responsibilities of the employees of the company"
+  ],
+  "answer_letters": [
+   "f"
+  ],
+  "explanation": "Strategic planning = a formalized process to make strategic decisions that includes a desired future position of the company."
+ },
+ {
+  "id": "isb_077",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "The ANSOFF model",
+  "options": [
+   "It deals only with corporate expansion strategies",
+   "It deals with competitive growth strategies, including expansion and consolidation",
+   "It deals with corporate growth strategies, distinguishing between different expansion strategies and diversification strategies",
+   "It deals with all corporate development strategies in general"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Ansoff deals with corporate growth strategies, distinguishing expansion strategies from diversification strategies (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_078",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Be socially responsible considering the interests of multiple long-term stakeholders:",
+  "options": [
+   "It can improve the competitive position of the company whose target audience is very price sensitive",
+   "It is beneficial only if there are significant tax benefits for socially responsible companies",
+   "Increase transaction costs",
+   "It can allow the company to differentiate itself from competitors"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Being socially responsible can allow the company to differentiate itself from competitors (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_079",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The decision to follow a focus or segmentation strategy means:",
+  "options": [
+   "Competition in costs, to be able to set lower prices than the companies that compete in the entire sector.",
+   "The selection of sources of exclusivity that the company will use to distinguish its offers from those of its competitors.",
+   "The specialization through a SBU that offers totally different product/services from each other.",
+   "Segment selection by geographical area, clients or products."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "A focus/segmentation strategy means selecting a segment by geography, clients or products."
+ },
+ {
+  "id": "isb_080",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Sustainable competitive advantage",
+  "options": [
+   "It usually originates primarily form tangible (physical) resources",
+   "It arises from cost efficiency",
+   "Can be based on complex social phenomena",
+   "It leads to a gradual reduction in prices"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "A sustainable competitive advantage can be based on complex social phenomena (hard to imitate)."
+ },
+ {
+  "id": "isb_081",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "About Joint Venture, what sentence is true",
+  "options": [
+   "The JV is a mechanism that gives the partners a lot of flexibility and control in the foreign market and has very low risk mostly if one partner is from the foreign country",
+   "The key cross cultural success in international JV is to develop an understanding and deep respect for cultural differences",
+   "Joint Venture is a mechanism that does not require FDI because the partner abroad takes care of he major investments",
+   "The interest of the partners of the JV will remain the same for a long time because it is signed in the JV agreement"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The key to cross-cultural success in an international JV is to understand and deeply respect cultural differences."
+ },
+ {
+  "id": "isb_082",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Related to the generic environment analysis.",
+  "options": [
+   "Identify the external factors that affect the performance of the company, as well as the strengths and weaknesses that arise",
+   "None of the answers is correct",
+   "The strategic profile of the environment analyzes dimensions such as strategic, socio-cultural, economic, political and environmental",
+   "it identifies the external factors that affect the environment in which the company operates and serves to identify threats and opportunities that are presented to the company"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The generic-environment analysis identifies external factors that affect the firm and reveals threats and opportunities."
+ },
+ {
+  "id": "isb_083",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In relation to the different strategy levels, which sentence is true?",
+  "options": [
+   "An example of a business strategy is to decide if the company has to go international and how to enter in the new markets",
+   "An example of corporate strategy is to decide if the company has to compete in cost leadership or differentiation",
+   "mergers and acquisitions is the business strategy that companies going international do the most",
+   "An example of corporate strategy is to decide if the company has to go international and how to enter in the new markets"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Deciding to go international and how to enter new markets is an example of corporate strategy."
+ },
+ {
+  "id": "isb_084",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements is true?",
+  "options": [
+   "Every successful strategy is based on cost leadership",
+   "Sustainable competitive advantage depends on the company’s benchmarking capacity",
+   "In order to have a competitive advantage, it is necessary to carry out different activities or carry out the same activities in another way",
+   "In order to obtain a sustainable competitive advantage, it is not advisable to make trade-offs."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "To have a competitive advantage the firm must perform different activities, or the same activities in a different way."
+ },
+ {
+  "id": "isb_085",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Emphasis in product design, slow market growth and low rivalry are characteristics of an industry when it is in the stage of ... in its life cycle",
+  "options": [
+   "Maturity",
+   "Growth",
+   "Introduction",
+   "Decline"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Emphasis on product design, slow growth and low rivalry characterize the Introduction stage of the life cycle."
+ },
+ {
+  "id": "isb_086",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The degree of rivalry between companies in a sector is greater when",
+  "options": [
+   "Industry is in the development or growth phase of its life cycle",
+   "Businesses have low fixed or storage costs",
+   "The products or services are very homogeneous",
+   "Barriers to entry are high"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Rivalry is greater when products/services are very homogeneous."
+ },
+ {
+  "id": "isb_087",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "It can be said that the relationship between strategy and management and leadership occurs as follows:",
+  "options": [
+   "Management and leadership styles do condition the implementation of the strategy.",
+   "Management and leadership styles do NOT condition the formulation of the strategy.",
+   "None of the answers to this question are correct.",
+   "No style of management and leadership is better suited to a type of strategy."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Management and leadership styles do condition the implementation of the strategy (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_088",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "CSR as part of a company’s strategic vision allows:",
+  "options": [
+   "Identify differentiation opportunities",
+   "Identify social investments that improve the competitiveness of the company",
+   "All the answers are correct",
+   "Identify innovation opportunities in the value chain"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "CSR can identify differentiation, social-investment and value-chain innovation opportunities (all correct)."
+ },
+ {
+  "id": "isb_089",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Some of the reasons why companies go international:",
+  "options": [
+   "Internal reasons like opportunities abroad not foreseen before",
+   "All the answers are true",
+   "External reasons like search for new markets and search for efficiency",
+   "Internal reasons like need to expand, and search for sources"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "All the listed reasons (internal and external) to go international are true."
+ },
+ {
+  "id": "isb_090",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The threat of vertical integration forward it implies:",
+  "options": [
+   "A higher bargaining power for the distributors",
+   "A higher bargaining power for suppliers",
+   "A higher bargaining power for clients",
+   "None of the answers is correct"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The threat of forward vertical integration by a supplier increases the supplier's bargaining power."
+ },
+ {
+  "id": "isb_091",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following is the definition of a business strategy:",
+  "options": [
+   "Are the firm's unique strengths that are embedded deeply.",
+   "The decisions that leaders make to compete in several markets",
+   "The variation of products a firm offers or geographical locations in which the firm competes.",
+   "The different ways to compete looking for the competitive advantage"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "A business strategy = the different ways to compete in search of a competitive advantage."
+ },
+ {
+  "id": "isb_092",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "When we talk about Mergers and Acquisitions (M&A’s):",
+  "options": [
+   "We talk about a corporate strategy.",
+   "We talk about a competitive strategy.",
+   "None of the answers is correct.",
+   "We talk about an external mechanism to carry out a corporate growth strategy."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "M&A is an external mechanism to carry out a corporate growth strategy."
+ },
+ {
+  "id": "isb_093",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Related to the Five Competitive Forces of Michael Porter, indicate the fact that implies less bargaining power for suppliers:",
+  "options": [
+   "High differentiation of the suppliers",
+   "Little importance of the buyers for the suppliers",
+   "Existence of substitute products",
+   "Control in hands of small number of suppliers"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The existence of substitute products gives suppliers LESS bargaining power."
+ },
+ {
+  "id": "isb_094",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In a SWOT, the location of the company in an industrial area with a lot of common services implies:",
+  "options": [
+   "Opportunity",
+   "Strength",
+   "Threat",
+   "Weakness"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Being located in an industrial cluster with shared services is a company Strength."
+ },
+ {
+  "id": "isb_095",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Some sources to obtain competitive cost advantage are given by:",
+  "options": [
+   "Style, prestige and reputation of the brand.",
+   "The perception and evaluation of the product by customers.",
+   "The variety of tastes and needs of customers.",
+   "Productivity, logistics, etc."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Cost-advantage sources include productivity, logistics, etc. (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_096",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Complexity is one of the elements of the strategy that differentiates it from other operational decisions in the organization. This complexity is due to:",
+  "options": [
+   "The culture of the organization is given and the strategy must be adapted to the same.",
+   "Too often, companies do not have enough strategic alternatives.",
+   "The strategy is about the future, which is difficult to predict.",
+   "Companies operate in static competitive environments."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Strategy is complex because it is about the future, which is difficult to predict."
+ },
+ {
+  "id": "isb_097",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Seat has just introduced the Mii electric, its first 100% battery powered car:",
+  "options": [
+   "The strategy behind this news is a related diversification strategy.",
+   "No answer is correct.",
+   "The corporate strategy behind this news is a penetration strategy.",
+   "The competitive strategy behind this news is product development because SEAT remains in the traditional vehicle market."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "SEAT's Mii electric is product development: a new product within its existing (traditional) vehicle market."
+ },
+ {
+  "id": "isb_098",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Which of the following statements about the Strategic Management Process are true?",
+  "options": [
+   "The tasks are independent from each other and need to be completed after one another.",
+   "The process doesn’t help to identify differences from planned strategies to firm performance.",
+   "A is false, B is correct.",
+   "Both are false.",
+   "Both are correct.",
+   "A is correct, B is false"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Both statements about the Strategic Management Process are false (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_099",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Some sources to obtain a competitive cost advantage are given by:",
+  "options": [
+   "Technological innovation",
+   "The perception and valuation of the product by customers",
+   "Spending on online marketing",
+   "The variety of tastes and needs of customers"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Technological innovation is a source of competitive cost advantage."
+ },
+ {
+  "id": "isb_100",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is the VISION?",
+  "options": [
+   "The vision is a statement identifying a critical consumer need.",
+   "The vision is a statement defining what an organization ultimately wants to be.",
+   "None of the answers is correct.",
+   "The vision is a statement defining what the organization actually does."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The vision is a statement defining what an organization ultimately wants to be."
+ },
+ {
+  "id": "isb_101",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding strategic thinking:",
+  "options": [
+   "None of the answers is correct.",
+   "Strategic planning and strategic thinking are the same.",
+   "Strategic thinking implies that everyone in the organization should apply the knowledge of the strategic plan in every day to day decision, so that the decisions of everyone in the organization go hand in hand to move the organization to the same direction.",
+   "Strategic thinking is required only for the top management."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Strategic thinking means everyone applies the strategic plan in day-to-day decisions so the whole organization moves in the same direction."
+ },
+ {
+  "id": "isb_102",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements about the rivalry among existing competitors in the 5 forces analysis is true?",
+  "options": [
+   "Rivaling competitors only compete over market share, not profitability.",
+   "Intensity between rivals can be determined by exit barriers.",
+   "Rivals can only compete in a competition over price.",
+   "The weaker the other forces, the stronger the rivalry."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The intensity of rivalry among competitors can be determined by exit barriers."
+ },
+ {
+  "id": "isb_103",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Porter Value Chain:",
+  "options": [
+   "None of these answers is correct .",
+   "It's made up of horizontal links (activities outside, relating the organization to suppliers and clients value chain) and vertical links (activities within the organization value chain).",
+   "Its objective is to know in what activity the company is generating greater value and in which activity the company is generating a lower value and could be improved.",
+   "Possible capabilities for competitive advantage are to be found only in the basic activities but not in the supporting activities."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The value chain's objective is to find in which activities the firm generates more or less value."
+ },
+ {
+  "id": "isb_104",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements about joint ventures is false?",
+  "options": [
+   "Partners can only exchange explicit knowledge",
+   "A partner can use it to enter foreign markets",
+   "Partners invest equity",
+   "Partners can misuse knowledge sharing"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "False: partners can share both explicit AND tacit knowledge, not only explicit."
+ },
+ {
+  "id": "isb_105",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Through external growth the company increases its market power because:",
+  "options": [
+   "It invests resources in new business differently than the ones it had before.",
+   "It reduces the number of competitors through horizontal integration with acquisitions or mergers.",
+   "Invest its resources in new assets to increase its production capacity.",
+   "None of these answers is correct."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "External growth increases market power by reducing the number of competitors (horizontal integration via M&A)."
+ },
+ {
+  "id": "isb_106",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Strategy formulation and implementation is a continuous and changing process. For this to be effective it must involve:",
+  "options": [
+   "All the answers are correct.",
+   "The CEO and the board of directors.",
+   "Middle managers and staff.",
+   "The board of directors, the CEO, and the chief financial officer."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Effective strategy formulation/implementation must involve everyone (CEO, board, middle managers and staff)."
+ },
+ {
+  "id": "isb_107",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "In the context of company growth, the strategy of market development can be achieved:",
+  "options": [
+   "Developing a new segment with new KSF different than the ones before.",
+   "None of the answers are correct.",
+   "Identifying new functions and benefits of the current products.",
+   "Defining new resources."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Market development can be achieved by developing a new segment with different key success factors."
+ },
+ {
+  "id": "isb_108",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding the areas or levels of strategy, which of these statements is correct:",
+  "options": [
+   "A strategy corresponding to the competitive level would be the acquisition by the company of another company.",
+   "A typical functional level strategy would be to decide which businesses the company should enter.",
+   "Competitive or business strategies are those that seek to find the competitive advantage of the company.",
+   "Competitive or business strategies are those that seek to find the competitive advantage of the sector."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Competitive/business strategies seek the competitive advantage of the COMPANY (not of the sector)."
+ },
+ {
+  "id": "isb_109",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The generic business strategies (Porter) are:",
+  "options": [
+   "Cost leadership and Differentiation.",
+   "Cost leadership, Differentiation, and growth.",
+   "Cost leadership, Differentiation and development.",
+   "Cost leadership, differentiation and segmentation. Segmentation is very different than cost leadership and differentiation."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Porter's generic business strategies: cost leadership, differentiation and segmentation (focus)."
+ },
+ {
+  "id": "isb_110",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements about mergers and acquisitions is true?",
+  "options": [
+   "Both M&A could be a mechanism for horizontal integration.",
+   "A disadvantage of M&As is that they are costly for both sides.",
+   "M&As always create competitive advantage.",
+   "Because of contractual agreements, M&As are not vulnerable to the conflict of interests between managers and stakeholders."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Both mergers and acquisitions can be mechanisms for horizontal integration."
+ },
+ {
+  "id": "isb_111",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which is the correct definition of an acquisition?",
+  "options": [
+   "When at least one partner takes partial ownership in another partner.",
+   "The joining of two independent companies to form a combined entity.",
+   "The purchase or takeover of one company by another company.",
+   "Standalone organizations created and jointly owned by two or more parent companies."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "An acquisition is the purchase or takeover of one company by another."
+ },
+ {
+  "id": "isb_112",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is the difference between cost leadership and focused cost leadership strategy?",
+  "options": [
+   "Focused cost leadership focuses on a broader market and therefore managers need to be more focused.",
+   "Focused cost leadership focuses on reducing the cost of a specific product.",
+   "Focused cost leadership has a different strategic position to cost leadership.",
+   "Focused cost leadership focuses on a specific part of the market."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Focused cost leadership targets a specific part (segment) of the market."
+ },
+ {
+  "id": "isb_113",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "According to the VRIO framework, what is a resource that is valuable but not rare?",
+  "options": [
+   "Temporary competitive advantage.",
+   "Sustainable competitive advantage.",
+   "Competitive disadvantage.",
+   "Competitive Parity."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "VRIO: valuable but not rare => competitive parity (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_114",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Regarding the Strategic Plan:",
+  "options": [
+   "A 10% of the strategic plans fail due to bad implementation.",
+   "The participation of all the departments of the organization is important only in the implementation of the strategic plan but not in its elaboration.",
+   "It should be created by the top management and middle management.",
+   "Every department of the organization should be involved in the elaboration of the strategic plan."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Every department of the organization should be involved in elaborating the strategic plan."
+ },
+ {
+  "id": "isb_115",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following statements about a good strategy are true?",
+  "options": [
+   "A good strategy is a grandiose statement",
+   "A good strategy includes a guiding policy",
+   "I) is false, II) is true",
+   "Both are true",
+   "Both are true",
+   "I) is true, II) is false"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "A good strategy includes a guiding policy (true) and is NOT a grandiose statement (false): I) false, II) true."
+ },
+ {
+  "id": "isb_116",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Some sources to obtain a competitive cost advantage are given by:",
+  "options": [
+   "The variety of tastes and needs of customers.",
+   "Neither answer is correct.",
+   "Complements to the product (technical design of packaging, logistics, sales network, after-sales services, etc.)",
+   "The perception and valuation of the product by customers."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Cost-advantage sources include complements to the product (packaging design, logistics, sales network, after-sales) (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_117",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In a SWOT an opportunity is:",
+  "options": [
+   "Very motivated employees.",
+   "To expand to international markets.",
+   "None of the answers is true.",
+   "To produce vegetarian products."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "None of the answers is an opportunity: motivated employees is a strength, expanding/producing vegetarian are strategies (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_118",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "A strategic business unit:",
+  "options": [
+   "It corresponds to that area of the company that obtains benefits.",
+   "None of the answers is correct.",
+   "It is a unit used for the formulation of the strategy but not for the implementation.",
+   "It necessarily coincides with the established organizational units."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "A strategic business unit corresponds to the area of the company that obtains its own benefits (a profit center)."
+ },
+ {
+  "id": "isb_119",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The pharmaceutical industry has high profits, due to, among other factors:",
+  "options": [
+   "The existence of low barriers of entry, such as patents.",
+   "The existence of substitute products for the prescription drugs.",
+   "The low differentiation of the products in this industry.",
+   "Backward vertical integration of the companies of this industry to meet their particular needs."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "High pharma profits relate to high entry barriers (patents); among these options, backward vertical integration to meet specific needs is the marked answer."
+ },
+ {
+  "id": "isb_120",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Point out the correct statement regarding the Porter Value Chain:",
+  "options": [
+   "The competitive advantage is achieved when the company develops and integrates the activities of its value chain in a better differentiated way than its rivals and therefore at a higher cost.",
+   "Porter value chain is a complement of Porter 5 Forces that helps to understand where the value of the chain supplier - company - client is.",
+   "The value chain consists of four basic elements: support activities, main activities, value generating activities and the margin.",
+   "The value chain analysis is an internal analysis tool that serves to identify sources of competitive advantage."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The value-chain analysis is an internal analysis tool that serves to identify sources of competitive advantage (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_121",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The threat of retaliation in the pharmaceutical industry:",
+  "options": [
+   "It reduces the bargaining power of suppliers.",
+   "It increases the barriers of exit of the industry.",
+   "It increases the level of attractiveness of the industry for new entrants.",
+   "It increases the barriers of entry for new potential entrants."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The threat of retaliation increases the barriers of entry for new potential entrants."
+ },
+ {
+  "id": "isb_122",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Can the culture of the organization be considered as an important source of sustained competitive advantage for the company?",
+  "options": [
+   "No, since the culture of the organization can only produce ambiguity for a company in the application of certain strategies.",
+   "No, since a strong organizational culture can only be an obstacle for a company in achieving a sustained competitive advantage.",
+   "Yes, since the organizational culture can be used as a means of control within the company and domination in the industry.",
+   "Yes, since a company with a unique and valuable organizational culture may have an advantage that is difficult to imitate over other companies."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Yes: a unique and valuable organizational culture can be an advantage that is hard to imitate."
+ },
+ {
+  "id": "isb_123",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is the MISSION?",
+  "options": [
+   "None of the answers is correct.",
+   "The mission is a statement identifying a critical consumer need.",
+   "The mission is a statement defining what an organization ultimately wants to be.",
+   "The mission is a statement defining what the organization actually does."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "The mission is a statement defining what the organization actually does."
+ },
+ {
+  "id": "isb_124",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "We can affirm that:",
+  "options": [
+   "The criteria used to define the Strategic Business Units (SBU) have to do with the characteristics of the company's products, the markets in which it operates and the production process used.",
+   "The SBU as a whole is the subdivision of any company diversified into the different businesses in which it participates.",
+   "All the answers are correct.",
+   "The reason that justifies the need to define different SBUs lies in the heterogeneity of businesses that makes a single strategic treatment unfeasible."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "All the statements about SBUs are correct."
+ },
+ {
+  "id": "isb_125",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The Blue Ocean Strategy or Blue Ocean Strategy is about:",
+  "options": [
+   "Exploit an existing demand.",
+   "Choose between the trade-off of the differentiation strategy and cost leadership.",
+   "Align the value chain to your strategic choice of differentiation or low cost.",
+   "Create new spaces in markets where there is no competition."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Blue Ocean strategy = creating new market spaces where there is no competition."
+ },
+ {
+  "id": "isb_126",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "An agreement whereby two or more independent companies create a new company is called:",
+  "options": [
+   "Franchise.",
+   "Spin-off.",
+   "Start-up.",
+   "Joint Venture."
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "An agreement where two or more independent companies create a new company is a Joint Venture."
+ },
+ {
+  "id": "isb_127",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The Lacrem group, owned by the Farga family and ice cream manufacturer with the Farggi brand, is finalizing the acquisition of the assets and liabilities in the Peninsula and the Balearic Islands of the Canary group Kalise Menorquina (GKM). The operation will lead to what will be the fifth largest ice cream maker in Europe.",
+  "options": [
+   "The Lacrem group's strategy is a horizontal integration, therefore market penetration.",
+   "The Lacrem group's strategy is vertical integration, therefore market penetration.",
+   "None of the answers is correct.",
+   "Farggi's strategy is a clear diversification."
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Lacrem/Farggi acquiring a competitor (GKM) is horizontal integration, therefore market penetration."
+ },
+ {
+  "id": "isb_128",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What is the purpose of the values statement?",
+  "options": [
+   "The values are a declaration that should be always supported by the actions of the company",
+   "It's easy to find companies that have acted against their declared values. This damages the image and reputation of the company.",
+   "All the answers are correct",
+   "Guide an organization as it works to achieve its vision"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "All statements about the values statement are correct."
+ },
+ {
+  "id": "isb_129",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Related to the Strategic Management Process, what statement is not correct:",
+  "options": [
+   "With the internal analysis, the company extracts information about its strengths and weaknesses, as well as the opportunities and threats of the environment.",
+   "The internal analysis analyzes the resources and capacities of the company and it helps to identify the competitive advantage",
+   "The process has different phases starting with the philosophy about the basic orientation of the company with the vision, mission and values, the internal and external analysis, design of the strategies, evaluation and selection of the strategy, implementation, and control.",
+   "The formulation of the strategy thinks in the future of the organization while the implementation of the same constructs the present"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Incorrect statement: internal analysis yields strengths/weaknesses; opportunities and threats come from the EXTERNAL analysis."
+ },
+ {
+  "id": "isb_130",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Identify which one is a threat",
+  "options": [
+   "None of them",
+   "We don’t have enough information to say if one of these statements are a threat",
+   "The global pandemic",
+   "Competitors start their international expansion"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Competitors starting their international expansion is a threat (an external negative factor)."
+ },
+ {
+  "id": "isb_131",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "The cost leadership is especially recommended when the product:",
+  "options": [
+   "Meets very complex needs",
+   "It is produced with specific non-standardized technique",
+   "It is technically simple",
+   "It has to be adapted to each client"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Cost leadership is especially recommended when the product is technically simple."
+ },
+ {
+  "id": "isb_132",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Lidl will close its fiscal year 2019 with 42 new stores in Spain, after investing 220 million euros and creating 500 jobs. After completing the renovation stage of its supermarkets, in 2018 it began a process of net expansion that in 2019 has led it to open a total of 42 stores, 29 of them net, while the other 13 correspond to new points of sale that replace others that had either become obsolete or had a worse location.",
+  "options": [
+   "Lidl’s corporate strategy is horizontal integration through acquisition",
+   "None of the answers is correct",
+   "Lidl’s corporate strategy is market penetration in Spain",
+   "The growth of the LIDL has been without acquiring any existing chain, it is therefore an inorganic growth."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Opening own new stores without acquiring any chain is organic market penetration in Spain."
+ },
+ {
+  "id": "isb_133",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Based on M.Porter Five Forces, the arrival of the internet has meant a reduction of the profits of the existing companies because:",
+  "options": [
+   "The cost of changing suppliers has increased",
+   "Internet shopping has increased the bargaining power of suppliers",
+   "It has meant the reduction of entry barriers",
+   "It has increased the differentiation among competitors"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "The internet reduced incumbents' profits mainly by lowering barriers to entry."
+ },
+ {
+  "id": "isb_134",
+  "type": "multiple_choice",
+  "topic": "Why & Where to Go International",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which sentence is true?",
+  "options": [
+   "All corporate strategies imply growth.",
+   "Corporate strategies like diversification and restructuring imply growth.",
+   "Corporate strategies like consolidation and restructuring do not imply growth.",
+   "Corporate strategies like diversification and expansion do not imply growth."
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Corporate strategies like consolidation and restructuring do not imply growth."
+ },
+ {
+  "id": "isb_135",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "The model of 5 Forces of Michael Porter explains the profitability of an industry by analysing the forces existing among current rivals, new entrants, substitute products, suppliers and clients. But what of the following are limitations of this model: It does not take into account the existence of complementary products",
+  "options": [
+   "It does not take into account the existence of other agents for example public administrations, government, etc..",
+   "all the answers are limitations to the model 5 Forces of Porter",
+   "Represents a static image of the competition of an industry because the competitive structure of a sector is conditioned by the strategies of the companies that comprise it",
+   "It does not take into account the existence of complementary products"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "All the listed items are limitations of Porter's 5 Forces model (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_136",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "About these 2 statements",
+  "options": [
+   "A “deliberate strategy” is the planned, chosen and implemented strategy, as corresponds in the rational and structured process",
+   "“Unplanned strategies” or emerging strategies emerge in real life and can be implemented even though they were not planned",
+   "None is true",
+   "A and B are true",
+   "Only B is true",
+   "Only A is true"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Both are true: deliberate strategy is planned and implemented; emergent strategy appears in real life though unplanned (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_137",
+  "type": "multiple_choice",
+  "topic": "Competitive & Growth Strategies",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "To start with the elaboration of the Strategic Plan the first step is:",
+  "options": [
+   "It is very important to start analyzing the external environment, generic and specific, as well as analyzing the international situation to be able to do the SWOT",
+   "It is necessary and convenient to think about where the company wants to be in the next 5-10 years, as well as understand and define the reason why the company exists and its values",
+   "It is very important to identify the business opportunities so that the company can formulate strategies that helps to exploit them",
+   "All these answers are correct"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "The first step of the strategic plan is to think where the company wants to be in 5-10 years and define its mission and values (confirmed by SM-II)."
+ },
+ {
+  "id": "isb_138",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What Statement is true:",
+  "options": [
+   "Vertical integration implies always diversification strategy",
+   "Vertical integration does not always implies diversification strategy",
+   "Vertical integration never implies diversification strategy",
+   "Vertical integration implies market penetration strategy because the company grows."
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Vertical integration does not always imply a diversification strategy."
+ },
+ {
+  "id": "isb_139",
+  "type": "multiple_choice",
+  "topic": "Entry Modes",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What Statement is true",
+  "options": [
+   "Going international from scratch is the same as growing inorganic",
+   "Going international greenfield implies growing organic",
+   "Going international by doing an acquisition with your own financial resources if an organic growth",
+   "The are very little differences between the terms “Greenfield”, “From Scratch” or “Organic growth”"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Going international greenfield (from scratch with own resources) implies organic growth."
+ },
+ {
+  "id": "isb_140",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "ISM practice bank",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Finding differentiation in value chain could be:",
+  "options": [
+   "In purchasing: focusing on economies of scale",
+   "In human resources: training for customer services and excellence",
+   "None of the answers",
+   "In human resources: nonunion labor and job rotation"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Differentiation in the value chain: training for customer service and excellence (Human Resources) (confirmed by SM-II)."
+ },
+ {
+  "id": "sm2_01",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What competitive strategy is reflected in the following sentence? \"Rexona, whose deodorants promise to be the most durable on the market (48 hours of sweat protection).\"",
+  "options": [
+   "Differentiation",
+   "Product development",
+   "Diversification",
+   "Market development"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Promising a unique, superior attribute (most durable) is a Differentiation strategy."
+ },
+ {
+  "id": "sm2_02",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In a SWOT, which of these statements is NOT an opportunity?",
+  "options": [
+   "The opportunity of increasing demand in our sector",
+   "The low interest rate opportunity to borrow",
+   "The opportunity to expand to new foreign markets",
+   "All the answers are opportunities"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Expanding to new foreign markets is a strategy/action, not an external opportunity."
+ },
+ {
+  "id": "sm2_03",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "The computer system used by hospitals for patient management, within the Porter Value Chain, corresponds to:",
+  "options": [
+   "A production activity",
+   "A technology support activity",
+   "An organizational and human-resources support activity",
+   "Internal logistics"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "An information/management system is a Technology support activity in the value chain."
+ },
+ {
+  "id": "sm2_04",
+  "type": "multiple_choice",
+  "topic": "Porter Value Chain",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Finding differentiation in the Value Chain could be:",
+  "options": [
+   "In Human Resources: non-union labour and job rotation",
+   "In Human Resources: training for customer service and excellence",
+   "None of the answers",
+   "In Purchasing: economies of scale"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Training for customer service and excellence creates a distinctive experience => differentiation."
+ },
+ {
+  "id": "sm2_05",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What corporate strategy is reflected in the Clearblue news (same ovulation test sold to two opposite target groups, only the packaging and target change)?",
+  "options": [
+   "Product Diversification",
+   "Product development",
+   "Market development",
+   "Market diversification"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Same product taken to a new market/segment (couples avoiding pregnancy) = Market development."
+ },
+ {
+  "id": "sm2_08",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In VRIO analysis:",
+  "options": [
+   "It is used to analyze whether the detected KSFs are relevant",
+   "All the answers are correct",
+   "It helps to assess only the variables of rarity and imitability",
+   "It is used to analyze whether a resource or capability is really a sustainable competitive advantage"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "VRIO assesses whether a resource/capability is a (sustainable) competitive advantage via Value, Rarity, Imitability and Organization."
+ },
+ {
+  "id": "sm2_10",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What corporate strategy is reflected? \"Milka launches Milka Oreo Brownie and Milka Cacahuete y Caramelo Crujiente, responding to consumer needs and changing habits.\"",
+  "options": [
+   "Market penetration",
+   "Market development",
+   "Product development",
+   "Market diversification"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "New products for the existing market = Product development."
+ },
+ {
+  "id": "sm2_11",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "Regarding the Process of Strategic Management, what sentence is true:",
+  "options": [
+   "The strategic-analysis information is well classified directly into strategies",
+   "None is true",
+   "In the formulation phase only senior management should take part",
+   "The first phase is implementation followed by analysis"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "None of the listed statements correctly describes the process."
+ },
+ {
+  "id": "sm2_12",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What strategy is reflected in the Canon news (starting in the personal desktop copier industry, targeting homes instead of the large/fast machines for companies)?",
+  "options": [
+   "Statement 1 and 2 are correct",
+   "None of the statements is correct",
+   "Statement 2: Canon's diversification created a new market",
+   "Statement 1: Canon differentiated with a new product"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Both statements apply: Canon created a new product for a new (domestic) market = a form of diversification/new-market creation."
+ },
+ {
+  "id": "sm2_13",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What strategy do you identify in the Dell news (no physical stores, online build-to-order, low cost structure, but strong emphasis on quality and service)?",
+  "options": [
+   "Dual strategy",
+   "Cost leadership",
+   "Differentiation in quality",
+   "Adaptation to the client strategy"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Dell pursues low cost AND quality/service at the same time => a dual (hybrid) strategy."
+ },
+ {
+  "id": "sm2_14",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In a SWOT, which of these statements is true?",
+  "options": [
+   "Weaknesses show only financial weaknesses",
+   "All the answers are true",
+   "In strengths you can see the company's strengths such as a healthy financial state and a knowledgeable, motivated team",
+   "Strengths are external factors"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Strengths are internal positive factors such as a healthy financial state and a strong human team."
+ },
+ {
+  "id": "sm2_15",
+  "type": "multiple_choice",
+  "topic": "Strategy, Planning & Organization",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "In relation to the Mission, Vision and Values, what sentence is true:",
+  "options": [
+   "The Mission is important for all members of the organization because it defines the reason for the company (why it does what it does, how, and what)",
+   "The Mission only matters for top management",
+   "None of the answers is true",
+   "The Vision defines what the organization actually does today"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "The mission states the company's reason for being (what it does, how and why) and matters for everyone."
+ },
+ {
+  "id": "sm2_16",
+  "type": "multiple_choice",
+  "topic": "Porter Diamond & Country Competitiveness",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "To analyze the competitive environment, the following tools are useful:",
+  "options": [
+   "5 Forces of Porter and Abell",
+   "Strategic Profile and Porter Diamond",
+   "PESTEL analysis",
+   "All answers are correct"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Porter's 5 Forces and Abell's model are tools for the competitive (specific) environment."
+ },
+ {
+  "id": "sm2_17",
+  "type": "multiple_choice",
+  "topic": "Cases & Scenarios",
+  "source": "resto",
+  "origin": "Strategic Management II exam",
+  "verified": true,
+  "format": "concept_mc",
+  "question": "What corporate strategy is reflected? \"Coca-Cola launches a stevia-sweetened line to enter the vegan/natural market.\" (corporate-strategy framing)",
+  "options": [
+   "Market development: it does not develop a new product",
+   "Diversification: it develops a new product (with stevia) to enter a new market for vegan products",
+   "Differentiation with stevia",
+   "Product development: a new product in the same market"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "As a corporate-growth strategy: a new product entering a new market (vegan) = diversification."
+ },
+ {
+  "id": "cls_01",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "All else equal, in H-Form organizations, the value of internal capital markets increases because of greater:",
+  "options": [
+   "Interferences by HQ managers into operational decisions of divisions",
+   "Information asymmetry between managers and external investors",
+   "Efficiency in the external capital market",
+   "Interferences by HQ managers into strategic decisions of divisions"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Internal capital markets add most value when external markets are inefficient, i.e. when information asymmetry between managers and outside investors is high."
+ },
+ {
+  "id": "cls_02",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following is NOT generally a potential benefit of related diversification?",
+  "options": [
+   "Growth",
+   "Redeployment of non-financial resources",
+   "Economies of scale and scope",
+   "Risk diversification"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Risk diversification is the classic benefit of UNRELATED diversification, not of related diversification."
+ },
+ {
+  "id": "cls_03",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following is NOT generally a potential benefit of unrelated diversification?",
+  "options": [
+   "Risk diversification",
+   "Internal Capital Market",
+   "Growth",
+   "Operational synergies"
+  ],
+  "answer_letters": [
+   "d"
+  ],
+  "explanation": "Operational synergies require relatedness; they are a benefit of RELATED diversification."
+ },
+ {
+  "id": "cls_04",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "How can Caterpillar best deal with the highly cyclical earth-moving equipment industry?",
+  "options": [
+   "Pursue unrelated diversification",
+   "Pursue related diversification",
+   "Focus on construction equipment",
+   "Focus on mining equipment"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Unrelated diversification smooths cash flows across non-correlated businesses, dampening the industry's cyclicality."
+ },
+ {
+  "id": "cls_05",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Alpha: WTP 100€, avg cost 60€. Beta: WTP 75€, avg cost 50€. Both price 60€. Which firm creates the greatest value?",
+  "options": [
+   "Firm Alpha creates more value than Beta",
+   "Firm Beta creates more value than Alpha",
+   "Only firm Alpha creates value",
+   "Only firm Beta creates value"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Value created = WTP - cost. Alpha = 100-60 = 40; Beta = 75-50 = 25. Alpha creates more value."
+ },
+ {
+  "id": "cls_06",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "At consumer-surplus parity, by what euro amount will the profit margin of the firm creating the greatest value differ from that of the firm creating the smaller value?",
+  "options": [
+   "10",
+   "25",
+   "15",
+   "0"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "At consumer-surplus parity the margin gap equals the value-created gap: 40 - 25 = 15€."
+ },
+ {
+  "id": "cls_07",
+  "type": "multiple_choice",
+  "topic": "M&A, Growth & Divestitures",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Resource redeployment theory: for which non-scale-free resources are firms LEAST likely to use internal redeployment (rather than external divestment)?",
+  "options": [
+   "Usage-flexible and firm-flexible resources",
+   "Usage-flexible and firm-specific resources",
+   "Usage-specific and firm-flexible resources",
+   "Usage-specific and firm-specific resources"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Firm-flexible resources have an external market (so they are divested), and usage-specific ones cannot be repurposed internally => least internal redeployment."
+ },
+ {
+  "id": "cls_08",
+  "type": "multiple_choice",
+  "topic": "International Strategy Types",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Inter-temporal economies of scope can be exploited through internal redeployment only for resources that have:",
+  "options": [
+   "Opportunity costs in their use (i.e., non-scale-free resources)",
+   "A public-goods nature (i.e., scale-free resources)",
+   "V-R-I-N characteristics",
+   "No capacity constraints"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Inter-temporal redeployment matters for non-scale-free resources, which have opportunity costs and cannot be used everywhere at once."
+ },
+ {
+  "id": "cls_09",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Economies of learning:",
+  "options": [
+   "Reduce average costs as the accumulated output increases",
+   "Reduce variable cost as the accumulated output increases",
+   "Reduce average costs as the accumulated variety of output increases",
+   "Reduce variable cost as the accumulated variety of output increases"
+  ],
+  "answer_letters": [
+   "a"
+  ],
+  "explanation": "Learning (experience) curve: average cost falls as cumulative output grows."
+ },
+ {
+  "id": "cls_10",
+  "type": "multiple_choice",
+  "topic": "General Strategy",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What of the following is NOT a radical innovation strategy?",
+  "options": [
+   "Low-end disruption",
+   "High-end disruption",
+   "Targeting non-consumption",
+   "All of the above are strategies for radical innovation"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Disruptive/radical innovation comes via low-end disruption and targeting non-consumption; 'high-end disruption' is not a standard radical-innovation strategy."
+ },
+ {
+  "id": "cls_11",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following resources and capabilities do NOT typically lead to a sustainable competitive advantage?",
+  "options": [
+   "Specialized knowledge",
+   "Patents and technology",
+   "Financial assets",
+   "Cross-functional integration"
+  ],
+  "answer_letters": [
+   "c"
+  ],
+  "explanation": "Financial assets are valuable but neither rare nor hard to imitate, so they do not sustain a competitive advantage."
+ },
+ {
+  "id": "cls_12",
+  "type": "multiple_choice",
+  "topic": "Resources, VRIO & Diversification",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "What term describes a firm earning a higher rate of economic profit than the average of other firms in the same market?",
+  "options": [
+   "Industry effect",
+   "Competitive advantage",
+   "Business unit effect",
+   "Competitive positions"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "Earning above-average economic profit within a market is the definition of competitive advantage."
+ },
+ {
+  "id": "cls_13",
+  "type": "multiple_choice",
+  "topic": "5 Forces & Industry Analysis",
+  "source": "resto",
+  "origin": "Class questions",
+  "verified": false,
+  "format": "concept_mc",
+  "question": "Which of the following conditions does NOT tend to decrease industry profitability?",
+  "options": [
+   "Many sellers in the market",
+   "Significant switching costs",
+   "Some firms have excess capacity",
+   "The industry is stagnant or declining"
+  ],
+  "answer_letters": [
+   "b"
+  ],
+  "explanation": "High switching costs lock customers in and tend to INCREASE profitability; the others intensify competition and reduce it."
+ }
+]
